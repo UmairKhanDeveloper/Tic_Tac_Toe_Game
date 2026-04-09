@@ -49,17 +49,10 @@ fun HomeScreen(navController: NavController) {
                 modifier = Modifier
                     .padding(bottom = 10.dp)
                     .size(height = 68.dp, width = 300.dp)
-                    .clickable {navController.navigate(Screens.SelectLevelScreen.route)}
+                    .clickable {navController.navigate(Screens.GameScreen.route)}
 
             )
-            Image(
-                painter = painterResource(id = R.drawable.settingbutton),
-                contentDescription = null,
-                modifier = Modifier
-                    .size(height = 68.dp, width = 300.dp)
-                    .clickable {}
 
-            )
         }
 
 
